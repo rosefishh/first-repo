@@ -1,4 +1,2 @@
-fuck you aman 
-midhil fingir
-no aman is good gyal
-aman big booty 
+maths is my favourite subject
+i love coding
